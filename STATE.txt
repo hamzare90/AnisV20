@@ -1,0 +1,37 @@
+Anis 2.0 source (v9 screens, azkar polished and glyph set)
+==========================================================
+
+State: source-tree SHA-256 176615f3fd746a7e1a5380fcdcfcaeaf8d892085855271273bd10a7e7ab80862
+Rule:  SHA-256 over every file's relative path plus its content hash, sorted by path,
+       over exactly the files this archive contains, excluding build output, .gradle,
+       .idea, .kotlin, *.iml, the sandbox-only .aistudio and public folders, and this file.
+
+APK built from this tree
+  file:      Anis-2.0-azkar.apk
+  bytes:     19,121,742 (18.2 MB)
+  sha256:    fb72ec626b792872893cae916647241a1da54b0ae4b590ed15edb7914c28c9f3
+  versionCode 8, versionName 2.0, applicationId com.anis.islamic
+  signed with the project test key, which is deliberately not part of this archive
+  (see SIGNING-AND-BUILD.md, "Signing").
+
+Build and signing: see SIGNING-AND-BUILD.md for the exact release and test commands,
+the toolchain versions, the keystore environment variables and which flags are sandbox
+constraints.
+
+In this tree
+  - v9 home: hero prayer card, continue card, cover artwork, wird card
+  - v9 prayer: arch hero, prayer timeline, adhan and qibla cards, week strip, scene layer
+  - v9 library: header with Arabic-plural counts, live search, five chips, surah rows, stats card
+  - azkar: header, wird card, two-column category grid with a glyph per category meaning
+    (sun, crescent, star, rising sun, mosque, doorway, open book, lantern, shield), and the
+    dhikr-of-day card with its counter at the end of the scroll
+  - the six cover PNGs in res/drawable-xhdpi and res/drawable-xxhdpi
+
+Still open
+  1. Prayer week strip is display only; day selection not wired.
+  2. Library rows show the ayah count where the render shows a duration, because
+     undownloaded surahs have no real duration in the data.
+  3. The string extraction pass, roughly 90 hardcoded Arabic strings across home,
+     PlayerComponents, AmbientPlayerComponents, AyahImageShare, HomeMihrab, MihrabComponents.
+  4. From the earlier phase: language switching, widget vector icons, two-pane large-screen
+     layouts, the bespoke listening mixer.

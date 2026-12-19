@@ -1,0 +1,36 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Radiating Broadcast Waves -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F4C75E"
+        android:strokeWidth="2.0"
+        android:strokeLineCap="round"
+        android:pathData="M15.8,10.5 C19.5,7.2 28.5,7.2 32.2,10.5 M11.5,6.8 C17.5,1.8 30.5,1.8 36.5,6.8" />
+    <!-- Emerald Radio Body with Rounded Arch Look -->
+    <path
+        android:fillColor="#0B5E3C"
+        android:strokeColor="#EAB84A"
+        android:strokeWidth="2.0"
+        android:pathData="M9.0,17.5 H39.0 C40.8,17.5 42.2,18.9 42.2,20.7 V37.8 C42.2,39.6 40.8,41.0 39.0,41.0 H9.0 C7.2,41.0 5.8,39.6 5.8,37.8 V20.7 C5.8,18.9 7.2,17.5 9.0,17.5 Z" />
+    <!-- Antenna Mast -->
+    <path
+        android:fillColor="#F4C75E"
+        android:pathData="M23.1,11.5 H24.9 V17.5 H23.1 Z M24.0,9.5 A2.2,2.2 0 1,1 23.99,9.5 Z" />
+    <!-- Golden Speaker Grille & Dial -->
+    <path
+        android:fillColor="#F5CA68"
+        android:pathData="M16.5,24.5 A5.5,5.5 0 1,1 16.49,24.5 Z" />
+    <path
+        android:fillColor="#08422A"
+        android:pathData="M16.5,26.8 A3.2,3.2 0 1,1 16.49,26.8 Z" />
+    <path
+        android:fillColor="#FAF3DF"
+        android:pathData="M26.5,24.5 H37.0 V28.5 H26.5 Z" />
+    <path
+        android:fillColor="#E9B849"
+        android:pathData="M26.5,32.0 H37.0 V34.0 H26.5 Z M26.5,35.5 H33.5 V37.5 H26.5 Z" />
+</vector>

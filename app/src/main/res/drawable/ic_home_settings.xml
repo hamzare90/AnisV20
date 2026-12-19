@@ -1,0 +1,24 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="32dp"
+    android:height="32dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <!-- Ornate 8-Point Islamic Star Gear -->
+    <path
+        android:fillColor="#0C6843"
+        android:strokeColor="#F2C357"
+        android:strokeWidth="2.0"
+        android:pathData="M11.2,11.2 H36.8 V36.8 H11.2 Z" />
+    <path
+        android:fillColor="#095234"
+        android:strokeColor="#F2C357"
+        android:strokeWidth="2.0"
+        android:pathData="M24.0,5.8 L42.2,24.0 L24.0,42.2 L5.8,24.0 Z" />
+    <!-- Inner Gold Medallion Ring -->
+    <path
+        android:fillColor="#F4C75E"
+        android:pathData="M24.0,15.2 A8.8,8.8 0 1,1 23.99,15.2 Z" />
+    <path
+        android:fillColor="#083F29"
+        android:pathData="M24.0,19.4 A4.6,4.6 0 1,1 23.99,19.4 Z" />
+</vector>

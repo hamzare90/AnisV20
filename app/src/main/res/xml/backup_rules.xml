@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Settings and the Room database are backed up; downloaded media and cached audio are not. -->
+<full-backup-content>
+    <include domain="sharedpref" path="." />
+    <include domain="database" path="." />
+    <exclude domain="file" path="recitations" />
+    <exclude domain="file" path="adhan_tones" />
+    <exclude domain="file" path="ambient_sounds" />
+    <exclude domain="file" path="custom_adhan" />
+    <exclude domain="external" path="." />
+</full-backup-content>

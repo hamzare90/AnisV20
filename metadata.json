@@ -1,0 +1,6 @@
+{
+  "name": "أنيس — ANIS",
+  "description": "تطبيق إسلامي فاخر متكامل للقرآن الكريم والتلاوات الصوتية، مواقيت الصلاة والأذان، الأذكار، المسبحة، القبلة، والراديو الإسلامي.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

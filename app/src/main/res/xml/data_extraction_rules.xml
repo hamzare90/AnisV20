@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 12+: keep settings and database, drop downloaded and cached audio on both routes. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="." />
+        <exclude domain="file" path="recitations" />
+        <exclude domain="file" path="adhan_tones" />
+        <exclude domain="file" path="ambient_sounds" />
+        <exclude domain="file" path="custom_adhan" />
+    </cloud-backup>
+    <device-transfer>
+        <include domain="sharedpref" path="." />
+        <include domain="database" path="." />
+        <exclude domain="file" path="recitations" />
+        <exclude domain="file" path="adhan_tones" />
+        <exclude domain="file" path="ambient_sounds" />
+        <exclude domain="file" path="custom_adhan" />
+    </device-transfer>
+</data-extraction-rules>

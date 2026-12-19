@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">mp3quran.net</domain>
+        <domain includeSubdomains="true">server8.mp3quran.net</domain>
+        <domain includeSubdomains="true">server11.mp3quran.net</domain>
+        <domain includeSubdomains="true">server12.mp3quran.net</domain>
+        <domain includeSubdomains="true">server13.mp3quran.net</domain>
+        <domain includeSubdomains="true">server6.mp3quran.net</domain>
+    </domain-config>
+</network-security-config>

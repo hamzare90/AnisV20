@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:shortcutId="quran"
+        android:enabled="true"
+        android:icon="@drawable/ic_nav_quran_filled"
+        android:shortcutShortLabel="@string/shortcut_quran"
+        android:shortcutLongLabel="@string/shortcut_quran">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.anis.islamic"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="anis_nav_target" android:value="quran" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="azkar"
+        android:enabled="true"
+        android:icon="@drawable/ic_nav_azkar_filled"
+        android:shortcutShortLabel="@string/shortcut_azkar"
+        android:shortcutLongLabel="@string/shortcut_azkar">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.anis.islamic"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="anis_nav_target" android:value="azkar:" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:shortcutId="qibla"
+        android:enabled="true"
+        android:icon="@drawable/ic_home_qibla"
+        android:shortcutShortLabel="@string/shortcut_qibla"
+        android:shortcutLongLabel="@string/shortcut_qibla">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetPackage="com.anis.islamic"
+            android:targetClass="com.example.MainActivity">
+            <extra android:name="anis_nav_target" android:value="qibla" />
+        </intent>
+    </shortcut>
+</shortcuts>
